@@ -54,4 +54,4 @@ footer b{font:700 22px 'Source Serif 4',Georgia,serif;color:#141414}
 .reseaux span{color:#777;margin-right:4px}
 .reseaux a,.reseaux button{border:1px solid #141414;padding:5px 12px;text-decoration:none;color:#141414;background:#fff;font:inherit;cursor:pointer}
 .reseaux a:hover,.reseaux button:hover{background:#141414;color:#fff}
-@media(max-width:860px){.une{grid-template-columns:1fr}.ligne{grid-template-columns:1fr}.ligne img{order:-1}.une h2{font-size:30px}article.texte h1{font-size:32px}.logo .nom{font-size:32px}nav.menu a{margin:0 8px}}
+@media(max-width:860px){.une{grid-template-columns:1fr}.ligne{grid-template-columns:1fr}.ligne img{order:-1}.une h2{font-size:30px}article.texte h1{font-size:32px}.logo .nom{font-size:32px}nav.menu{white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;text-align:left;padding-left:10px}nav.menu a{margin:0 8px;white-space:nowrap}}
